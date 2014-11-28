@@ -1,5 +1,6 @@
 Front end 
 ====
+* [jquery class](http://www.maiziedu.com/lesson/4112)
 * [auto prfix ](https://github.com/postcss/autoprefixer) 
 * [online auto prefix](http://cssprefixer.appspot.com/)
 * [css gradient generator](https://www.google.com/search?q=css+gradient+generator&ie=utf-8&oe=utf-8&aq=t&rls=org.mozilla:en-US:official&client=firefox-a&channel=sb)
