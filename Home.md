@@ -1,5 +1,7 @@
 Front end 
 ====
+* [jQuery validation plug-in](http://jqueryvalidation.org/)
+* [jQuery UI](http://jqueryui.com/demos/)
 * [MDN reference network ](https://developer.mozilla.org/en-US/)
 * [jquery class](http://www.maiziedu.com/lesson/4112)
 * [auto prfix ](https://github.com/postcss/autoprefixer) 
