@@ -1,6 +1,6 @@
 Front end 
 ====
-* [jQuery validation plug-in](http://jqueryvalidation.org/)
+* [jQuery validation plug-in](http://jqueryvalidation.org/validate/)
 * [jQuery UI](http://jqueryui.com/demos/)
 * [MDN reference network ](https://developer.mozilla.org/en-US/)
 * [jquery class](http://www.maiziedu.com/lesson/4112)
