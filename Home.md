@@ -1,5 +1,7 @@
 Front end 
 ====
+* [some icon in html and css](http://one-div.com/)
+* [css3 compatibility ](http://css3please.com/)
 * [jQuery validation plug-in](http://jqueryvalidation.org/validate/)
 * [jQuery UI](http://jqueryui.com/demos/)
 * [MDN reference network ](https://developer.mozilla.org/en-US/)
